@@ -1,0 +1,55 @@
+{
+  "hbo max": {
+    "tip": "web",
+    "url": "https://play.max.com",
+    "takma_adlar": ["max", "hbo"]
+  },
+  "netflix": {
+    "tip": "web",
+    "url": "https://www.netflix.com",
+    "takma_adlar": []
+  },
+  "disney plus": {
+    "tip": "web",
+    "url": "https://www.disneyplus.com",
+    "takma_adlar": ["disney"]
+  },
+  "prime video": {
+    "tip": "web",
+    "url": "https://www.primevideo.com",
+    "takma_adlar": ["amazon prime", "prime"]
+  },
+  "spotify": {
+    "tip": "web",
+    "url": "https://open.spotify.com",
+    "takma_adlar": []
+  },
+  "youtube": {
+    "tip": "web",
+    "url": "https://www.youtube.com",
+    "takma_adlar": []
+  },
+  "gmail": {
+    "tip": "web",
+    "url": "https://mail.google.com",
+    "takma_adlar": ["mail", "e posta"]
+  },
+  "notepad": {
+    "tip": "exe",
+    "yol": "notepad.exe",
+    "islem_adi": "notepad.exe",
+    "takma_adlar": ["not defteri"]
+  },
+  "hesap makinesi": {
+    "tip": "exe",
+    "yol": "calc.exe",
+    "islem_adi": "CalculatorApp.exe",
+    "takma_adlar": ["hesap makinası"]
+  },
+  "chrome": {
+    "tip": "exe",
+    "yol": "chrome.exe",
+    "islem_adi": "chrome.exe",
+    "takma_adlar": ["google chrome", "tarayıcı"]
+  }
+}
